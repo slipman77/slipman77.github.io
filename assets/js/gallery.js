@@ -19,12 +19,11 @@
 	function show(index) {
 		current = wrap(index);
 
-		var link = links[current],
-			text = link.querySelector('img').alt;
+		var link = links[current];
 
 		image.src = link.href;
-		image.alt = text;
-		caption.textContent = text;
+		image.alt = link.querySelector('img').alt;
+		caption.textContent = link.getAttribute('data-pose');
 		credit.textContent = link.parentNode.nextElementSibling.textContent;
 
 		// Load the neighboring photos ahead of time.
