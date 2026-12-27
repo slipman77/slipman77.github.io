@@ -602,16 +602,6 @@ html:has(.viewer[open]) {
 	margin-top: 24px;
 }
 
-.signup .response {
-	margin-top: 8px;
-	color: #a3261b;
-	font-weight: 700;
-}
-
-.signup #mce-success-response {
-	color: var(--green);
-}
-
 .honeypot {
 	position: absolute;
 	left: -5000px;
