@@ -331,6 +331,18 @@ h1 {
 	border-radius: 6px;
 }
 
+.subscribe {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 12px 20px;
+	margin-top: 18px;
+}
+
+.subscribe p {
+	width: 100%;
+}
+
 .notes {
 	display: grid;
 	gap: 28px;
